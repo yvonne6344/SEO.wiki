@@ -47,4 +47,5 @@
 ***
 
 **補充：**<br>
-rel="nofollow" 的使用方式，可參閱 http://augus-blog.logdown.com/posts/143390-seo-rel-nofollow <br>
+rel="nofollow" 的使用方式：<br>
+可參閱 http://augus-blog.logdown.com/posts/143390-seo-rel-nofollow <br>
